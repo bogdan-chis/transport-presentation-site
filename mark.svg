@@ -1,0 +1,20 @@
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="markGrad" x1="6" y1="10" x2="58" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#6E9CFF"/>
+      <stop offset="0.5" stop-color="#2E5EEA"/>
+      <stop offset="1" stop-color="#0F2D7A"/>
+    </linearGradient>
+  </defs>
+
+  <circle cx="30" cy="32" r="17" fill="none" stroke="#3A517A" stroke-width="1.4" opacity="0.6"/>
+  <ellipse cx="30" cy="32" rx="7" ry="17" fill="none" stroke="#3A517A" stroke-width="1" opacity="0.45"/>
+  <path d="M13 26 H47" stroke="#3A517A" stroke-width="1" opacity="0.4"/>
+  <path d="M13 38 H47" stroke="#3A517A" stroke-width="1" opacity="0.4"/>
+
+  <path d="M4 44 C18 40, 30 30, 40 16 C41 15, 43 15, 42.5 17 C34 32, 21 43, 6 48 C4.5 48.5, 3 46, 4 44 Z" fill="url(#markGrad)"/>
+  <path d="M12 50 C26 46, 38 36, 48 22 C49 20.5, 51 20.5, 50 22.5 C41 38, 28 49, 14 54 C12.5 54.5, 11 52, 12 50 Z" fill="url(#markGrad)" opacity="0.85"/>
+  <path d="M22 54 C34 50, 45 41, 54 28 C55 26.5, 57 27, 56 29 C47 43, 35 53, 24 57.5 C22.5 58, 21 55.8, 22 54 Z" fill="url(#markGrad)" opacity="0.65"/>
+
+  <circle cx="53" cy="15" r="2.6" fill="#F5A623"/>
+</svg>

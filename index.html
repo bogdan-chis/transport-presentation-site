@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Transitour Cargo — Transport rutier urgent în Europa</title>
+<meta name="description" content="Transitour Cargo coordonează transport rutier urgent în Europa: FTL, grupaj, transport internațional și tracking live.">
+<link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<nav class="nav">
+  <div class="container">
+    <a href="index.html" class="brand">
+      <img src="assets/mark.svg" alt="Transitour Cargo">
+      <span class="brand-text"><b>Transitour</b> Cargo<span class="brand-sub">Transport Urgent</span></span>
+    </a>
+    <div class="nav-links">
+      <a href="index.html" data-i18n="nav.home">Acasă</a>
+      <a href="services.html" data-i18n="nav.services">Servicii</a>
+      <a href="fleet.html" data-i18n="nav.fleet">Flotă</a>
+      <a href="about.html" data-i18n="nav.about">Despre noi</a>
+      <a href="contact.html" data-i18n="nav.contact">Contact</a>
+    </div>
+    <div class="nav-right">
+      <a href="tel:+40770539975" class="nav-phone"><span class="dot"></span> +40 770 539 975</a>
+      <div class="lang-switch">
+        <button data-lang="ro">RO</button><button data-lang="es">ES</button><button data-lang="en">EN</button>
+      </div>
+      <button class="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <div class="nav-mobile-panel">
+    <a href="index.html" data-i18n="nav.home">Acasă</a>
+    <a href="services.html" data-i18n="nav.services">Servicii</a>
+    <a href="fleet.html" data-i18n="nav.fleet">Flotă</a>
+    <a href="about.html" data-i18n="nav.about">Despre noi</a>
+    <a href="contact.html" data-i18n="nav.contact">Contact</a>
+    <a href="tel:+40770539975" class="nav-phone"><span class="dot"></span> +40 770 539 975</a>
+    <div class="lang-switch">
+      <button data-lang="ro">RO</button><button data-lang="es">ES</button><button data-lang="en">EN</button>
+    </div>
+  </div>
+</nav>
+
+<!-- ============ HERO ============ -->
+<header class="hero">
+  <div class="container hero-grid">
+    <div>
+      <div class="eyebrow" data-i18n="hero.eyebrow">Transport rutier internațional · Marfă urgentă</div>
+      <h1>
+        <span data-i18n="hero.title1">Marfa ta,</span><br>
+        <span data-i18n="hero.title2">livrată la</span>
+        <span class="accent" data-i18n="hero.title3">timp. Mereu.</span>
+      </h1>
+      <p class="lede" data-i18n="hero.lede">Transitour Cargo coordonează transport rutier urgent în Europa — plecări rapide, tracking activ și șoferi care cunosc fiecare graniță pe dinafară.</p>
+      <div class="hero-actions">
+        <a href="contact.html" class="btn btn-primary"><span data-i18n="hero.cta1">Cere o ofertă</span> <span class="btn-arrow">→</span></a>
+        <a href="services.html" class="btn btn-ghost" data-i18n="hero.cta2">Vezi serviciile</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat"><b data-i18n="hero.stat1n">24/7</b><span data-i18n="hero.stat1l">Dispecerat activ</span></div>
+        <div class="hero-stat"><b data-i18n="hero.stat2n">15+</b><span data-i18n="hero.stat2l">Țări deservite</span></div>
+        <div class="hero-stat"><b data-i18n="hero.stat3n">48h</b><span data-i18n="hero.stat3l">Timp mediu graniță</span></div>
+      </div>
+    </div>
+
+    <div class="hero-panel">
+      <div class="panel-head">
+        <span class="mono">TC-0442-RO</span>
+        <span class="live"><span class="dot"></span> <span data-i18n="hero.panel.live">Transport activ</span></span>
+      </div>
+      <div class="panel-route">
+        <div class="city"><b data-i18n="hero.panel.from">Bucur.</b><span class="mono">44.43°N</span></div>
+        <div class="line"></div>
+        <div class="city"><b data-i18n="hero.panel.to">Munch.</b><span class="mono">48.14°N</span></div>
+      </div>
+      <div class="panel-meta">
+        <div class="item"><span data-i18n="hero.panel.eta.l">ETA estimat</span><b class="mono" data-i18n="hero.panel.eta.v">18:40</b></div>
+        <div class="item"><span data-i18n="hero.panel.status.l">Status</span><b class="green" data-i18n="hero.panel.status.v">În tranzit</b></div>
+        <div class="item"><span data-i18n="hero.panel.driver.l">Șofer</span><b data-i18n="hero.panel.driver.v">M. Ionescu</b></div>
+        <div class="item"><span data-i18n="hero.panel.temp.l">Tip marfă</span><b class="amber" data-i18n="hero.panel.temp.v">General</b></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- signature route line -->
+  <div class="route-divider" aria-hidden="true">
+    <svg viewBox="0 0 1200 90" preserveAspectRatio="none">
+      <path class="route-path" d="M-20 70 C 150 20, 300 90, 460 40 S 750 15, 900 55 S 1100 20, 1230 45" />
+      <circle class="waypoint" cx="150" cy="35" r="3.5"/>
+      <circle class="waypoint-ring d1" cx="150" cy="35" r="3.5"/>
+      <circle class="waypoint" cx="460" cy="40" r="3.5"/>
+      <circle class="waypoint-ring d2" cx="460" cy="40" r="3.5"/>
+      <circle class="waypoint" cx="900" cy="55" r="3.5"/>
+      <circle class="waypoint-ring d3" cx="900" cy="55" r="3.5"/>
+    </svg>
+  </div>
+</header>
+
+<!-- ============ SERVICES PREVIEW ============ -->
+<section>
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow" data-i18n="home.services.eyebrow">Ce facem</div>
+      <h2 data-i18n="home.services.title">Servicii construite pentru viteză</h2>
+      <p class="lede" data-i18n="home.services.lede">De la o singură paletă la un camion complet, mișcăm marfă acolo unde trebuie, exact când trebuie.</p>
+    </div>
+    <div class="grid-3">
+      <div class="card reveal">
+        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z" stroke-linejoin="round"/></svg></div>
+        <h3 data-i18n="home.services.s1.title">Transport urgent</h3>
+        <p data-i18n="home.services.s1.desc">Plecare în aceeași zi pentru livrări cu termen critic, oriunde în Europa.</p>
+        <span class="route-shield">E70 · E85</span>
+      </div>
+      <div class="card reveal reveal-delay-1">
+        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M1 15h13V6H1v9Z"/><path d="M14 9h4l4 4v2h-8V9Z"/><circle cx="5.5" cy="18" r="1.8"/><circle cx="17.5" cy="18" r="1.8"/></svg></div>
+        <h3 data-i18n="home.services.s2.title">Transport FTL</h3>
+        <p data-i18n="home.services.s2.desc">Camion complet, rută dedicată, fără opriri intermediare.</p>
+        <span class="route-shield">FTL</span>
+      </div>
+      <div class="card reveal reveal-delay-2">
+        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg></div>
+        <h3 data-i18n="home.services.s3.title">Grupaj / LTL</h3>
+        <p data-i18n="home.services.s3.desc">Consolidăm încărcături parțiale pentru costuri optimizate.</p>
+        <span class="route-shield">LTL</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROCESS ============ -->
+<section class="section-alt">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow" data-i18n="home.process.eyebrow">Cum lucrăm</div>
+      <h2 data-i18n="home.process.title">De la solicitare la livrare</h2>
+    </div>
+    <div class="process">
+      <div class="step reveal">
+        <div class="step-num">01</div>
+        <h3 data-i18n="home.process.step1.t">Solicitare</h3>
+        <p data-i18n="home.process.step1.d">Ne trimiți detaliile mărfii și ruta dorită.</p>
+      </div>
+      <div class="step reveal reveal-delay-1">
+        <div class="step-num">02</div>
+        <h3 data-i18n="home.process.step2.t">Ofertă rapidă</h3>
+        <p data-i18n="home.process.step2.d">Primești un preț ferm în cel mult câteva ore.</p>
+      </div>
+      <div class="step reveal reveal-delay-2">
+        <div class="step-num">03</div>
+        <h3 data-i18n="home.process.step3.t">Preluare</h3>
+        <p data-i18n="home.process.step3.d">Camionul ajunge la punctul de încărcare programat.</p>
+      </div>
+      <div class="step reveal reveal-delay-3">
+        <div class="step-num">04</div>
+        <h3 data-i18n="home.process.step4.t">Livrare & tracking</h3>
+        <p data-i18n="home.process.step4.d">Urmărești transportul până la destinație.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STATS ============ -->
+<section>
+  <div class="container">
+    <div class="stats-strip reveal">
+      <div class="stat-cell"><b data-count="12">0</b><span data-i18n="home.stats.s1l">Ani de activitate</span></div>
+      <div class="stat-cell"><b data-count="40" data-suffix="+">0</b><span data-i18n="home.stats.s2l">Vehicule în flotă</span></div>
+      <div class="stat-cell"><b data-count="15">0</b><span data-i18n="home.stats.s3l">Țări europene</span></div>
+      <div class="stat-cell"><b data-count="2400" data-suffix="+">0</b><span data-i18n="home.stats.s4l">Transporturi anual</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA ============ -->
+<section style="padding-top:0;">
+  <div class="container">
+    <div class="cta-banner reveal">
+      <div>
+        <h2 data-i18n="home.cta.title">Ai marfă de mutat urgent?</h2>
+        <p data-i18n="home.cta.desc">Trimite-ne ruta și termenul limită. Revenim cu o soluție în cel mai scurt timp.</p>
+      </div>
+      <div class="cta-actions">
+        <a href="tel:+40770539975" class="btn btn-primary"><span data-i18n="home.cta.btn1">Sună acum</span></a>
+        <a href="mailto:transitourcargo@gmail.com" class="btn btn-ghost"><span data-i18n="home.cta.btn2">Trimite email</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand">
+          <img src="assets/mark.svg" alt="Transitour Cargo">
+          <span class="brand-text"><b>Transitour</b> Cargo</span>
+        </a>
+        <p data-i18n="footer.tagline">Transport rutier urgent, coordonat cu precizie, de la preluare până la semnătura de livrare.</p>
+      </div>
+      <div>
+        <h4 data-i18n="footer.nav">Navigare</h4>
+        <ul>
+          <li><a href="index.html" data-i18n="nav.home">Acasă</a></li>
+          <li><a href="services.html" data-i18n="nav.services">Servicii</a></li>
+          <li><a href="fleet.html" data-i18n="nav.fleet">Flotă</a></li>
+          <li><a href="about.html" data-i18n="nav.about">Despre noi</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="footer.services">Servicii</h4>
+        <ul>
+          <li><a href="services.html" data-i18n="services.s1.title">Transport urgent</a></li>
+          <li><a href="services.html" data-i18n="services.s2.title">Transport FTL</a></li>
+          <li><a href="services.html" data-i18n="services.s3.title">Grupaj / LTL</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="footer.contact">Contact</h4>
+        <ul>
+          <li><a href="tel:+40770539975" class="mono">+40 770 539 975</a></li>
+          <li><a href="mailto:transitourcargo@gmail.com">transitourcargo@gmail.com</a></li>
+          <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Transitour Cargo. <span data-i18n="footer.rights">Toate drepturile rezervate.</span></span>
+      <span class="mono">TRANSPORT URGENT · RO → EU</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/translations.js"></script>
+<script src="js/main.js"></script>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
