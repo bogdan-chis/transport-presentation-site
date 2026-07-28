@@ -1,4 +1,4 @@
-const TRANSLATIONS = {
+window.TRANSLATIONS = {
   ro: {
     "nav.home": "Acasă",
     "nav.services": "Servicii",

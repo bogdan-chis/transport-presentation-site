@@ -1,0 +1,1828 @@
+<!DOCTYPE html>
+<!-- Transitour Cargo — self-contained build v2 (all CSS/JS embedded, no external files needed) -->
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Transitour Cargo — Transport rutier urgent în Europa</title>
+<meta name="description" content="Transitour Cargo coordonează transport rutier urgent în Europa: FTL, grupaj, transport internațional și tracking live.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHZpZXdCb3g9IjAgMCA2NCA2NCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0ibWFya0dyYWQiIHgxPSI2IiB5MT0iMTAiIHgyPSI1OCIgeTI9IjU0IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzZFOUNGRiIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjAuNSIgc3RvcC1jb2xvcj0iIzJFNUVFQSIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMwRjJEN0EiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgoKICA8Y2lyY2xlIGN4PSIzMCIgY3k9IjMyIiByPSIxNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjM0E1MTdBIiBzdHJva2Utd2lkdGg9IjEuNCIgb3BhY2l0eT0iMC42Ii8+CiAgPGVsbGlwc2UgY3g9IjMwIiBjeT0iMzIiIHJ4PSI3IiByeT0iMTciIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzNBNTE3QSIgc3Ryb2tlLXdpZHRoPSIxIiBvcGFjaXR5PSIwLjQ1Ii8+CiAgPHBhdGggZD0iTTEzIDI2IEg0NyIgc3Ryb2tlPSIjM0E1MTdBIiBzdHJva2Utd2lkdGg9IjEiIG9wYWNpdHk9IjAuNCIvPgogIDxwYXRoIGQ9Ik0xMyAzOCBINDciIHN0cm9rZT0iIzNBNTE3QSIgc3Ryb2tlLXdpZHRoPSIxIiBvcGFjaXR5PSIwLjQiLz4KCiAgPHBhdGggZD0iTTQgNDQgQzE4IDQwLCAzMCAzMCwgNDAgMTYgQzQxIDE1LCA0MyAxNSwgNDIuNSAxNyBDMzQgMzIsIDIxIDQzLCA2IDQ4IEM0LjUgNDguNSwgMyA0NiwgNCA0NCBaIiBmaWxsPSJ1cmwoI21hcmtHcmFkKSIvPgogIDxwYXRoIGQ9Ik0xMiA1MCBDMjYgNDYsIDM4IDM2LCA0OCAyMiBDNDkgMjAuNSwgNTEgMjAuNSwgNTAgMjIuNSBDNDEgMzgsIDI4IDQ5LCAxNCA1NCBDMTIuNSA1NC41LCAxMSA1MiwgMTIgNTAgWiIgZmlsbD0idXJsKCNtYXJrR3JhZCkiIG9wYWNpdHk9IjAuODUiLz4KICA8cGF0aCBkPSJNMjIgNTQgQzM0IDUwLCA0NSA0MSwgNTQgMjggQzU1IDI2LjUsIDU3IDI3LCA1NiAyOSBDNDcgNDMsIDM1IDUzLCAyNCA1Ny41IEMyMi41IDU4LCAyMSA1NS44LCAyMiA1NCBaIiBmaWxsPSJ1cmwoI21hcmtHcmFkKSIgb3BhY2l0eT0iMC42NSIvPgoKICA8Y2lyY2xlIGN4PSI1MyIgY3k9IjE1IiByPSIyLjYiIGZpbGw9IiNGNUE2MjMiLz4KPC9zdmc+Cg==">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* ==========================================================================
+   TRANSITOUR CARGO — Design tokens & base
+   Concept: night-freight telemetry. GPS route lines, waypoint pings,
+   route-shield badges, dashboard mono type. The visual language of
+   getting a load across a border before the deadline hits.
+   ========================================================================== */
+
+:root {
+  /* Colors */
+  --bg: #0A0F1C;
+  --bg-soft: #0D1526;
+  --panel: #111C30;
+  --panel-alt: #16233B;
+  --panel-border: #223252;
+  --blue: #2E5EEA;
+  --blue-bright: #5B8CFF;
+  --blue-deep: #0F2D7A;
+  --amber: #F5A623;
+  --amber-dim: #8A5D1C;
+  --text: #F4F7FB;
+  --text-muted: #8DA0BE;
+  --text-faint: #55698C;
+  --line: #223252;
+  --success: #34C77B;
+
+  /* Type */
+  --font-display: 'Oswald', 'Arial Narrow', sans-serif;
+  --font-body: 'Inter', -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', 'SF Mono', monospace;
+
+  /* Layout */
+  --container: 1180px;
+  --radius: 4px;
+  --nav-h: 76px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+img { max-width: 100%; display: block; }
+a { color: inherit; text-decoration: none; }
+ul { list-style: none; }
+button { font-family: inherit; cursor: pointer; }
+
+.container {
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
+/* Background: animated asphalt-night glow */
+body::before {
+  content: '';
+  position: fixed;
+  inset: -10%;
+  z-index: -2;
+  background:
+    radial-gradient(ellipse 900px 500px at 15% -10%, rgba(46,94,234,0.20), transparent 60%),
+    radial-gradient(ellipse 700px 500px at 100% 10%, rgba(15,45,122,0.26), transparent 55%),
+    radial-gradient(ellipse 600px 500px at 50% 100%, rgba(245,166,35,0.06), transparent 60%),
+    var(--bg);
+  animation: driftGlow 22s ease-in-out infinite alternate;
+}
+
+@keyframes driftGlow {
+  0%   { transform: translate(0, 0) scale(1); }
+  50%  { transform: translate(-2%, 1.5%) scale(1.04); }
+  100% { transform: translate(2%, -1%) scale(1.02); }
+}
+
+/* Page load fade-in */
+body { animation: pageFade 0.6s ease both; }
+@keyframes pageFade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* Cursor glow — follows pointer, desktop only */
+.cursor-glow {
+  position: fixed;
+  top: 0; left: 0;
+  width: 420px; height: 420px;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 0;
+  background: radial-gradient(circle, rgba(46,94,234,0.14), transparent 70%);
+  transform: translate(-50%, -50%);
+  will-change: transform;
+  transition: opacity 0.3s ease;
+  opacity: 0;
+}
+.cursor-glow.active { opacity: 1; }
+@media (max-width: 780px), (hover: none) {
+  .cursor-glow { display: none; }
+}
+
+/* ==========================================================================
+   Typography
+   ========================================================================== */
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.01em;
+  line-height: 1.08;
+}
+
+h1 { font-size: clamp(2.6rem, 6vw, 5rem); font-weight: 600; }
+h2 { font-size: clamp(1.9rem, 3.6vw, 3rem); }
+h3 { font-size: 1.3rem; letter-spacing: 0.02em; }
+
+p { color: var(--text-muted); }
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--amber);
+  margin-bottom: 18px;
+}
+
+.eyebrow::before {
+  content: '';
+  width: 22px;
+  height: 1px;
+  background: var(--amber);
+  display: inline-block;
+}
+
+.lede {
+  font-size: 1.15rem;
+  color: var(--text-muted);
+  max-width: 620px;
+}
+
+.mono {
+  font-family: var(--font-mono);
+}
+
+/* Route-shield badge — mimics European route number signs (E70, E85...) */
+.route-shield {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.04em;
+  color: var(--blue-bright);
+  border: 1px solid var(--blue);
+  border-radius: 3px;
+  padding: 2px 7px;
+  background: rgba(46,94,234,0.08);
+}
+
+/* ==========================================================================
+   Buttons
+   ========================================================================== */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 0.95rem;
+  padding: 14px 26px;
+  border-radius: var(--radius);
+  border: 1px solid transparent;
+  transition: transform 0.18s ease, background 0.18s ease, border-color 0.18s ease;
+  white-space: nowrap;
+}
+
+.btn:focus-visible {
+  outline: 2px solid var(--amber);
+  outline-offset: 3px;
+}
+
+.btn-primary {
+  background: var(--amber);
+  color: #1A1103;
+}
+.btn-primary:hover { transform: translateY(-2px); background: #ffb63f; }
+
+.btn-ghost {
+  border-color: var(--panel-border);
+  color: var(--text);
+  background: rgba(255,255,255,0.02);
+}
+.btn-ghost:hover { border-color: var(--blue-bright); background: rgba(46,94,234,0.08); transform: translateY(-2px); }
+
+.btn-arrow { transition: transform 0.18s ease; }
+.btn:hover .btn-arrow { transform: translateX(3px); }
+
+/* ==========================================================================
+   Navigation
+   ========================================================================== */
+
+.nav {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  height: var(--nav-h);
+  z-index: 100;
+  background: rgba(10,15,28,0.72);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--panel-border);
+}
+
+.nav .container {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.brand img, .brand-mark { width: 36px; height: 36px; flex-shrink: 0; }
+.brand-text { font-family: var(--font-display); font-size: 1.15rem; letter-spacing: 0.02em; }
+.brand-text b { color: var(--blue-bright); font-weight: 600; }
+.brand-sub { display: block; font-family: var(--font-body); font-size: 0.62rem; letter-spacing: 0.14em; color: var(--amber); text-transform: uppercase; margin-top: 1px; }
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.nav-links a {
+  padding: 10px 16px;
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  border-radius: var(--radius);
+  transition: color 0.15s ease, background 0.15s ease;
+  position: relative;
+}
+.nav-links a:hover { color: var(--text); background: rgba(255,255,255,0.04); }
+.nav-links a.active { color: var(--blue-bright); }
+.nav-links a.active::after {
+  content: '';
+  position: absolute;
+  left: 16px; right: 16px; bottom: 4px;
+  height: 2px;
+  background: var(--amber);
+}
+.nav-links a::before {
+  content: '';
+  position: absolute;
+  left: 16px; right: 16px; bottom: 4px;
+  height: 2px;
+  background: var(--blue-bright);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.25s ease;
+}
+.nav-links a:hover::before { transform: scaleX(1); }
+.nav-links a.active::before { display: none; }
+
+.nav-right { display: flex; align-items: center; gap: 14px; }
+
+.nav-phone {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: var(--text);
+}
+.nav-phone .dot {
+  width: 7px; height: 7px; border-radius: 50%;
+  background: var(--success);
+  box-shadow: 0 0 0 0 rgba(52,199,123,0.6);
+  animation: pulseDot 2s infinite;
+  flex-shrink: 0;
+}
+
+@keyframes pulseDot {
+  0% { box-shadow: 0 0 0 0 rgba(52,199,123,0.55); }
+  70% { box-shadow: 0 0 0 7px rgba(52,199,123,0); }
+  100% { box-shadow: 0 0 0 0 rgba(52,199,123,0); }
+}
+
+/* language switcher */
+.lang-switch {
+  display: flex;
+  border: 1px solid var(--panel-border);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+.lang-switch button {
+  background: transparent;
+  border: none;
+  color: var(--text-faint);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  padding: 8px 10px;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+.lang-switch button + button { border-left: 1px solid var(--panel-border); }
+.lang-switch button.active { background: var(--blue); color: #fff; }
+.lang-switch button:hover:not(.active) { color: var(--text); background: rgba(255,255,255,0.05); }
+
+.nav-toggle {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: none;
+  border: none;
+  padding: 8px;
+}
+.nav-toggle span { width: 22px; height: 2px; background: var(--text); display: block; }
+
+/* ==========================================================================
+   Route line — signature element
+   A dashed GPS path with animated draw-in, pulsing waypoint pings,
+   and route-shield labels. Used in hero + as section dividers.
+   ========================================================================== */
+
+.route-divider {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  line-height: 0;
+}
+
+.route-divider svg { width: 100%; height: auto; display: block; }
+
+.route-path {
+  fill: none;
+  stroke: var(--blue);
+  stroke-width: 1.5;
+  stroke-dasharray: 6 7;
+  opacity: 0.55;
+}
+
+.route-path.drawing {
+  stroke-dasharray: 2200;
+  stroke-dashoffset: 2200;
+  animation: drawRoute 2.6s ease forwards;
+}
+
+@keyframes drawRoute {
+  to { stroke-dashoffset: 0; }
+}
+
+.waypoint {
+  fill: var(--amber);
+}
+.waypoint-ring {
+  fill: none;
+  stroke: var(--amber);
+  stroke-width: 1;
+  opacity: 0;
+  transform-origin: center;
+  animation: pingRing 2.4s ease-out infinite;
+}
+.waypoint-ring.d1 { animation-delay: 0.2s; }
+.waypoint-ring.d2 { animation-delay: 1s; }
+.waypoint-ring.d3 { animation-delay: 1.8s; }
+
+@keyframes pingRing {
+  0% { opacity: 0.7; transform: scale(0.3); }
+  100% { opacity: 0; transform: scale(2.6); }
+}
+
+/* ==========================================================================
+   Hero
+   ========================================================================== */
+
+.hero {
+  position: relative;
+  padding: calc(var(--nav-h) + 100px) 0 60px;
+  min-height: 92vh;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 60px;
+  align-items: center;
+  width: 100%;
+}
+
+.hero h1 { margin-bottom: 22px; }
+.hero h1 .accent { color: var(--blue-bright); }
+
+.word-line { overflow: hidden; display: block; }
+.word-line span {
+  display: inline-block;
+  transform: translateY(110%);
+  animation: wordUp 0.75s cubic-bezier(.2,.8,.2,1) forwards;
+}
+@keyframes wordUp {
+  to { transform: translateY(0); }
+}
+
+.hero-actions, .hero-stats { opacity: 0; animation: fadeUp 0.7s ease forwards; animation-delay: 0.9s; }
+.hero-stats { animation-delay: 1.05s; }
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.hero-actions {
+  display: flex;
+  gap: 14px;
+  margin: 34px 0 46px;
+  flex-wrap: wrap;
+}
+
+.hero-stats {
+  display: flex;
+  gap: 36px;
+  flex-wrap: wrap;
+}
+.hero-stat b {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 1.8rem;
+  color: var(--text);
+}
+.hero-stat span {
+  display: block;
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-faint);
+  margin-top: 4px;
+}
+
+/* dashboard panel */
+.hero-panel {
+  background: linear-gradient(155deg, var(--panel), var(--panel-alt));
+  border: 1px solid var(--panel-border);
+  border-radius: 8px;
+  padding: 28px;
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  will-change: transform;
+  opacity: 0;
+  animation: panelIn 0.8s cubic-bezier(.2,.8,.2,1) forwards;
+  animation-delay: 0.4s;
+}
+.hero-panel:hover { box-shadow: 0 30px 60px -20px rgba(46,94,234,0.35); }
+@keyframes panelIn {
+  from { opacity: 0; transform: translateY(30px) scale(0.96); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+.hero-panel::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 8px;
+  padding: 1px;
+  background: linear-gradient(155deg, rgba(91,140,255,0.4), transparent 60%);
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+
+.panel-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--text-faint);
+  letter-spacing: 0.06em;
+}
+.panel-head .live {
+  color: var(--success);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.panel-head .live .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--success); animation: pulseDot 2s infinite; }
+
+.panel-route {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: var(--font-mono);
+  margin-bottom: 22px;
+}
+.panel-route .city { text-align: center; }
+.panel-route .city b { display: block; font-size: 1.1rem; color: var(--text); }
+.panel-route .city span { font-size: 0.65rem; color: var(--text-faint); }
+.panel-route .line { flex: 1; height: 1px; background: repeating-linear-gradient(90deg, var(--blue) 0 6px, transparent 6px 12px); margin: 0 12px; position: relative; }
+.panel-route .line::after { content: '▸'; position: absolute; right: -2px; top: -9px; color: var(--amber); font-size: 0.8rem; }
+
+.panel-meta { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.panel-meta .item { background: rgba(255,255,255,0.02); border: 1px solid var(--panel-border); border-radius: var(--radius); padding: 12px 14px; }
+.panel-meta .item span { display: block; font-size: 0.62rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-faint); margin-bottom: 6px; }
+.panel-meta .item b { font-family: var(--font-mono); font-size: 0.95rem; color: var(--text); }
+.panel-meta .item b.amber { color: var(--amber); }
+.panel-meta .item b.green { color: var(--success); }
+
+/* ==========================================================================
+   Sections
+   ========================================================================== */
+
+section { position: relative; padding: 110px 0; }
+.section-head { max-width: 640px; margin-bottom: 56px; }
+.section-head.center { margin-left: auto; margin-right: auto; text-align: center; }
+
+.section-alt { background: var(--bg-soft); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+
+/* reveal on scroll */
+.reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.7s ease, transform 0.7s ease; }
+.reveal.visible { opacity: 1; transform: translateY(0); }
+.reveal-delay-1.visible { transition-delay: 0.1s; }
+.reveal-delay-2.visible { transition-delay: 0.2s; }
+.reveal-delay-3.visible { transition-delay: 0.3s; }
+
+/* ==========================================================================
+   Cards — services / fleet
+   ========================================================================== */
+
+.grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+
+.card {
+  background: var(--panel);
+  border: 1px solid var(--panel-border);
+  border-radius: 6px;
+  padding: 32px;
+  transition: transform 0.2s ease, border-color 0.25s ease, background 0.25s ease, box-shadow 0.25s ease;
+  position: relative;
+  overflow: hidden;
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+.card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(280px circle at var(--mx, 50%) var(--my, 0%), rgba(46,94,234,0.14), transparent 70%);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+}
+.card:hover::after { opacity: 1; }
+.card:hover { border-color: var(--blue); background: var(--panel-alt); box-shadow: 0 24px 44px -24px rgba(0,0,0,0.5); }
+.card:hover .card-icon { color: var(--amber); transform: scale(1.1) rotate(-4deg); }
+.card-icon { transition: color 0.25s ease, transform 0.25s ease; }
+
+.card-icon { color: var(--blue-bright); margin-bottom: 20px; transition: color 0.25s ease; }
+.card-icon svg { width: 30px; height: 30px; }
+
+.card h3 { margin-bottom: 10px; color: var(--text); }
+.card p { font-size: 0.92rem; }
+.card .route-shield { margin-top: 18px; }
+
+/* process steps */
+.process {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0;
+  position: relative;
+}
+.process::before {
+  content: '';
+  position: absolute;
+  top: 26px; left: 6%; right: 6%;
+  height: 1px;
+  background: repeating-linear-gradient(90deg, var(--blue) 0 6px, transparent 6px 12px);
+  z-index: 0;
+}
+.step { position: relative; z-index: 1; padding-right: 20px; }
+.step-num {
+  width: 52px; height: 52px;
+  border-radius: 50%;
+  background: var(--bg);
+  border: 1.5px solid var(--blue);
+  display: flex; align-items: center; justify-content: center;
+  font-family: var(--font-mono);
+  color: var(--blue-bright);
+  margin-bottom: 22px;
+  font-size: 0.95rem;
+}
+.step h3 { font-size: 1.05rem; margin-bottom: 8px; }
+.step p { font-size: 0.88rem; }
+
+/* stats strip */
+.stats-strip {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border: 1px solid var(--panel-border);
+  border-radius: 6px;
+  overflow: hidden;
+}
+.stat-cell {
+  padding: 30px 24px;
+  border-left: 1px solid var(--panel-border);
+  background: var(--panel);
+}
+.stat-cell:first-child { border-left: none; }
+.stat-cell b { display: block; font-family: var(--font-mono); font-size: 2.2rem; color: var(--blue-bright); }
+.stat-cell span { display: block; font-size: 0.72rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--text-faint); margin-top: 6px; }
+
+/* CTA banner */
+.cta-banner {
+  background: linear-gradient(120deg, var(--blue-deep), var(--panel) 70%);
+  border: 1px solid var(--panel-border);
+  border-radius: 8px;
+  padding: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+.cta-banner h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); margin-bottom: 10px; }
+.cta-banner p { color: rgba(244,247,251,0.75); max-width: 460px; }
+.cta-actions { display: flex; gap: 14px; flex-wrap: wrap; }
+
+/* ==========================================================================
+   Footer
+   ========================================================================== */
+
+.footer {
+  border-top: 1px solid var(--panel-border);
+  padding: 64px 0 32px;
+  background: var(--bg-soft);
+}
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr 1fr;
+  gap: 40px;
+  margin-bottom: 48px;
+}
+.footer-brand .brand { margin-bottom: 14px; }
+.footer-brand p { font-size: 0.88rem; max-width: 280px; }
+.footer h4 {
+  font-family: var(--font-body);
+  text-transform: uppercase;
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  color: var(--text-faint);
+  margin-bottom: 18px;
+  font-weight: 600;
+}
+.footer ul li { margin-bottom: 12px; }
+.footer ul a { font-size: 0.9rem; color: var(--text-muted); transition: color 0.15s ease; }
+.footer ul a:hover { color: var(--blue-bright); }
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 28px;
+  border-top: 1px solid var(--panel-border);
+  font-size: 0.8rem;
+  color: var(--text-faint);
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.footer-bottom .mono { color: var(--text-faint); }
+
+/* ==========================================================================
+   Page header (interior pages)
+   ========================================================================== */
+
+.page-header {
+  padding: calc(var(--nav-h) + 80px) 0 70px;
+  border-bottom: 1px solid var(--panel-border);
+  position: relative;
+  overflow: hidden;
+}
+.page-header .container { position: relative; z-index: 1; }
+.breadcrumb {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--text-faint);
+  margin-bottom: 20px;
+  letter-spacing: 0.04em;
+}
+.breadcrumb .sep { margin: 0 8px; color: var(--panel-border); }
+.breadcrumb .current { color: var(--blue-bright); }
+
+/* ==========================================================================
+   Forms (contact)
+   ========================================================================== */
+
+.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start; }
+
+.field { margin-bottom: 22px; }
+.field label {
+  display: block;
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-faint);
+  margin-bottom: 8px;
+}
+.field input, .field select, .field textarea {
+  width: 100%;
+  background: var(--panel);
+  border: 1px solid var(--panel-border);
+  border-radius: var(--radius);
+  padding: 13px 16px;
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  transition: border-color 0.15s ease;
+}
+.field input:focus, .field select:focus, .field textarea:focus {
+  outline: none;
+  border-color: var(--blue-bright);
+}
+.field textarea { resize: vertical; min-height: 120px; }
+
+.contact-info-list { display: flex; flex-direction: column; gap: 26px; margin-top: 30px; }
+.contact-info-item { display: flex; gap: 16px; align-items: flex-start; }
+.contact-info-item .ic {
+  width: 42px; height: 42px; flex-shrink: 0;
+  border: 1px solid var(--panel-border);
+  border-radius: var(--radius);
+  display: flex; align-items: center; justify-content: center;
+  color: var(--blue-bright);
+}
+.contact-info-item .ic svg { width: 19px; height: 19px; }
+.contact-info-item b { display: block; font-size: 0.95rem; color: var(--text); margin-bottom: 3px; }
+.contact-info-item span, .contact-info-item a { font-size: 0.9rem; color: var(--text-muted); }
+.contact-info-item a:hover { color: var(--blue-bright); }
+
+.map-frame {
+  border: 1px solid var(--panel-border);
+  border-radius: 6px;
+  overflow: hidden;
+  margin-top: 30px;
+  filter: grayscale(0.4) invert(0.92) contrast(0.9);
+}
+
+/* ==========================================================================
+   About — timeline, values
+   ========================================================================== */
+
+.timeline { position: relative; padding-left: 40px; }
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 7px; top: 6px; bottom: 6px;
+  width: 1px;
+  background: repeating-linear-gradient(180deg, var(--blue) 0 6px, transparent 6px 12px);
+}
+.tl-item { position: relative; padding-bottom: 44px; }
+.tl-item:last-child { padding-bottom: 0; }
+.tl-item::before {
+  content: '';
+  position: absolute;
+  left: -40px; top: 4px;
+  width: 15px; height: 15px;
+  border-radius: 50%;
+  background: var(--bg);
+  border: 2px solid var(--amber);
+}
+.tl-item .yr { font-family: var(--font-mono); color: var(--amber); font-size: 0.85rem; display: block; margin-bottom: 6px; }
+.tl-item h3 { font-size: 1.1rem; margin-bottom: 8px; }
+.tl-item p { font-size: 0.92rem; max-width: 520px; }
+
+.values-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+.value-item { padding: 26px; border: 1px solid var(--panel-border); border-radius: 6px; background: var(--panel); }
+.value-item h3 { font-size: 1rem; margin-bottom: 8px; display: flex; align-items: center; gap: 10px; }
+.value-item h3 .route-shield { font-size: 0.62rem; }
+.value-item p { font-size: 0.88rem; }
+
+/* ==========================================================================
+   Fleet
+   ========================================================================== */
+
+.fleet-card {
+  background: var(--panel);
+  border: 1px solid var(--panel-border);
+  border-radius: 6px;
+  overflow: hidden;
+  transition: border-color 0.25s ease, transform 0.25s ease;
+}
+.fleet-card:hover { border-color: var(--blue); transform: translateY(-4px); }
+.fleet-visual {
+  height: 160px;
+  background: linear-gradient(135deg, var(--panel-alt), var(--bg-soft));
+  display: flex; align-items: center; justify-content: center;
+  border-bottom: 1px solid var(--panel-border);
+  position: relative;
+  overflow: hidden;
+}
+.fleet-visual svg { width: 84px; height: 84px; color: var(--blue-bright); opacity: 0.9; }
+.fleet-visual .plate {
+  position: absolute; bottom: 12px; right: 12px;
+  font-family: var(--font-mono); font-size: 0.6rem;
+  color: var(--text-faint); border: 1px solid var(--panel-border);
+  padding: 2px 6px; border-radius: 2px;
+}
+.fleet-body { padding: 24px; }
+.fleet-body h3 { margin-bottom: 12px; }
+.fleet-specs { display: flex; flex-direction: column; gap: 8px; margin-top: 16px; }
+.fleet-specs .row { display: flex; justify-content: space-between; font-size: 0.82rem; border-bottom: 1px dashed var(--panel-border); padding-bottom: 8px; }
+.fleet-specs .row span:first-child { color: var(--text-faint); }
+.fleet-specs .row span:last-child { font-family: var(--font-mono); color: var(--text); }
+
+/* countries served strip */
+.countries-marquee {
+  overflow: hidden;
+  position: relative;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+}
+.countries-track {
+  display: flex;
+  gap: 12px;
+  width: max-content;
+  animation: marquee 32s linear infinite;
+}
+.countries-marquee:hover .countries-track { animation-play-state: paused; }
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+.countries-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.country-chip {
+  display: flex; align-items: center; gap: 8px;
+  padding: 8px 14px;
+  border: 1px solid var(--panel-border);
+  border-radius: 20px;
+  font-size: 0.85rem;
+  background: var(--panel);
+}
+.country-chip .code { font-family: var(--font-mono); color: var(--amber); font-size: 0.72rem; }
+
+/* ==========================================================================
+   Responsive
+   ========================================================================== */
+
+@media (max-width: 980px) {
+  .hero-grid { grid-template-columns: 1fr; }
+  .hero-panel { order: -1; }
+  .grid-3 { grid-template-columns: 1fr 1fr; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+  .process { grid-template-columns: 1fr 1fr; gap: 30px; }
+  .process::before { display: none; }
+  .form-grid { grid-template-columns: 1fr; }
+  .values-grid { grid-template-columns: 1fr; }
+  .stats-strip { grid-template-columns: 1fr 1fr; }
+  .stat-cell:nth-child(3) { border-left: none; }
+}
+
+@media (max-width: 720px) {
+  .nav-links, .nav-phone { display: none; }
+  .nav-toggle { display: flex; }
+  .grid-3, .grid-2 { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr; gap: 32px; }
+  .process { grid-template-columns: 1fr; }
+  .cta-banner { padding: 36px; flex-direction: column; align-items: flex-start; }
+  section { padding: 72px 0; }
+  .hero { padding: calc(var(--nav-h) + 60px) 0 40px; }
+  .stats-strip { grid-template-columns: 1fr 1fr; }
+  .stat-cell { border-left: none; border-top: 1px solid var(--panel-border); }
+  .stat-cell:nth-child(1), .stat-cell:nth-child(2) { border-top: none; }
+
+  .nav-mobile-panel {
+    position: fixed;
+    top: var(--nav-h); left: 0; right: 0;
+    background: var(--bg-soft);
+    border-bottom: 1px solid var(--panel-border);
+    padding: 20px 24px 28px;
+    display: none;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .nav-mobile-panel.open { display: flex; }
+  .nav-mobile-panel a { padding: 12px 4px; font-size: 1rem; border-bottom: 1px solid var(--panel-border); color: var(--text-muted); }
+  .nav-mobile-panel a.active { color: var(--blue-bright); }
+  .nav-mobile-panel .nav-phone { display: flex; margin-top: 10px; }
+  .nav-mobile-panel .lang-switch { display: flex; margin-top: 14px; width: fit-content; }
+}
+
+</style>
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<nav class="nav">
+  <div class="container">
+    <a href="index.html" class="brand">
+      <svg class="brand-mark" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="markGrad" x1="6" y1="10" x2="58" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#6E9CFF"/>
+      <stop offset="0.5" stop-color="#2E5EEA"/>
+      <stop offset="1" stop-color="#0F2D7A"/>
+    </linearGradient>
+  </defs>
+
+  <circle cx="30" cy="32" r="17" fill="none" stroke="#3A517A" stroke-width="1.4" opacity="0.6"/>
+  <ellipse cx="30" cy="32" rx="7" ry="17" fill="none" stroke="#3A517A" stroke-width="1" opacity="0.45"/>
+  <path d="M13 26 H47" stroke="#3A517A" stroke-width="1" opacity="0.4"/>
+  <path d="M13 38 H47" stroke="#3A517A" stroke-width="1" opacity="0.4"/>
+
+  <path d="M4 44 C18 40, 30 30, 40 16 C41 15, 43 15, 42.5 17 C34 32, 21 43, 6 48 C4.5 48.5, 3 46, 4 44 Z" fill="url(#markGrad)"/>
+  <path d="M12 50 C26 46, 38 36, 48 22 C49 20.5, 51 20.5, 50 22.5 C41 38, 28 49, 14 54 C12.5 54.5, 11 52, 12 50 Z" fill="url(#markGrad)" opacity="0.85"/>
+  <path d="M22 54 C34 50, 45 41, 54 28 C55 26.5, 57 27, 56 29 C47 43, 35 53, 24 57.5 C22.5 58, 21 55.8, 22 54 Z" fill="url(#markGrad)" opacity="0.65"/>
+
+  <circle cx="53" cy="15" r="2.6" fill="#F5A623"/>
+</svg>
+      <span class="brand-text"><b>Transitour</b> Cargo<span class="brand-sub">Transport Urgent</span></span>
+    </a>
+    <div class="nav-links">
+      <a href="index.html" data-i18n="nav.home">Acasă</a>
+      <a href="services.html" data-i18n="nav.services">Servicii</a>
+      <a href="fleet.html" data-i18n="nav.fleet">Flotă</a>
+      <a href="about.html" data-i18n="nav.about">Despre noi</a>
+      <a href="contact.html" data-i18n="nav.contact">Contact</a>
+    </div>
+    <div class="nav-right">
+      <a href="tel:+40770539975" class="nav-phone"><span class="dot"></span> +40 770 539 975</a>
+      <div class="lang-switch">
+        <button data-lang="ro">RO</button><button data-lang="es">ES</button><button data-lang="en">EN</button>
+      </div>
+      <button class="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <div class="nav-mobile-panel">
+    <a href="index.html" data-i18n="nav.home">Acasă</a>
+    <a href="services.html" data-i18n="nav.services">Servicii</a>
+    <a href="fleet.html" data-i18n="nav.fleet">Flotă</a>
+    <a href="about.html" data-i18n="nav.about">Despre noi</a>
+    <a href="contact.html" data-i18n="nav.contact">Contact</a>
+    <a href="tel:+40770539975" class="nav-phone"><span class="dot"></span> +40 770 539 975</a>
+    <div class="lang-switch">
+      <button data-lang="ro">RO</button><button data-lang="es">ES</button><button data-lang="en">EN</button>
+    </div>
+  </div>
+</nav>
+
+<!-- ============ HERO ============ -->
+<header class="hero">
+  <div class="container hero-grid">
+    <div>
+      <div class="eyebrow" data-i18n="hero.eyebrow">Transport rutier internațional · Marfă urgentă</div>
+      <h1>
+        <div class="word-line" data-i18n="hero.title1">Marfa ta,</div>
+        <div class="word-line" data-i18n="hero.title2">livrată la</div>
+        <div class="word-line accent" data-i18n="hero.title3">timp. Mereu.</div>
+      </h1>
+      <p class="lede" data-i18n="hero.lede">Transitour Cargo coordonează transport rutier urgent în Europa — plecări rapide, tracking activ și șoferi care cunosc fiecare graniță pe dinafară.</p>
+      <div class="hero-actions">
+        <a href="contact.html" class="btn btn-primary"><span data-i18n="hero.cta1">Cere o ofertă</span> <span class="btn-arrow">→</span></a>
+        <a href="services.html" class="btn btn-ghost" data-i18n="hero.cta2">Vezi serviciile</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat"><b data-i18n="hero.stat1n">24/7</b><span data-i18n="hero.stat1l">Dispecerat activ</span></div>
+        <div class="hero-stat"><b data-i18n="hero.stat2n">15+</b><span data-i18n="hero.stat2l">Țări deservite</span></div>
+        <div class="hero-stat"><b data-i18n="hero.stat3n">48h</b><span data-i18n="hero.stat3l">Timp mediu graniță</span></div>
+      </div>
+    </div>
+
+    <div class="hero-panel">
+      <div class="panel-head">
+        <span class="mono">TC-0442-RO</span>
+        <span class="live"><span class="dot"></span> <span data-i18n="hero.panel.live">Transport activ</span></span>
+      </div>
+      <div class="panel-route">
+        <div class="city"><b data-i18n="hero.panel.from">Bucur.</b><span class="mono">44.43°N</span></div>
+        <div class="line"></div>
+        <div class="city"><b data-i18n="hero.panel.to">Munch.</b><span class="mono">48.14°N</span></div>
+      </div>
+      <div class="panel-meta">
+        <div class="item"><span data-i18n="hero.panel.eta.l">ETA estimat</span><b class="mono" data-i18n="hero.panel.eta.v">18:40</b></div>
+        <div class="item"><span data-i18n="hero.panel.status.l">Status</span><b class="green" data-i18n="hero.panel.status.v">În tranzit</b></div>
+        <div class="item"><span data-i18n="hero.panel.driver.l">Șofer</span><b data-i18n="hero.panel.driver.v">M. Ionescu</b></div>
+        <div class="item"><span data-i18n="hero.panel.temp.l">Tip marfă</span><b class="amber" data-i18n="hero.panel.temp.v">General</b></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- signature route line -->
+  <div class="route-divider" aria-hidden="true">
+    <svg viewBox="0 0 1200 90" preserveAspectRatio="none">
+      <path id="heroRoute" class="route-path" d="M-20 70 C 150 20, 300 90, 460 40 S 750 15, 900 55 S 1100 20, 1230 45" />
+      <circle class="waypoint" cx="150" cy="35" r="3.5"/>
+      <circle class="waypoint-ring d1" cx="150" cy="35" r="3.5"/>
+      <circle class="waypoint" cx="460" cy="40" r="3.5"/>
+      <circle class="waypoint-ring d2" cx="460" cy="40" r="3.5"/>
+      <circle class="waypoint" cx="900" cy="55" r="3.5"/>
+      <circle class="waypoint-ring d3" cx="900" cy="55" r="3.5"/>
+      <g>
+        <circle r="4.5" style="fill:#F5A623;">
+          <animateMotion dur="7s" repeatCount="indefinite" rotate="auto" begin="1s">
+            <mpath href="#heroRoute"/>
+          </animateMotion>
+        </circle>
+      </g>
+    </svg>
+  </div>
+</header>
+
+<!-- ============ SERVICES PREVIEW ============ -->
+<section>
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow" data-i18n="home.services.eyebrow">Ce facem</div>
+      <h2 data-i18n="home.services.title">Servicii construite pentru viteză</h2>
+      <p class="lede" data-i18n="home.services.lede">De la o singură paletă la un camion complet, mișcăm marfă acolo unde trebuie, exact când trebuie.</p>
+    </div>
+    <div class="grid-3">
+      <div class="card reveal">
+        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z" stroke-linejoin="round"/></svg></div>
+        <h3 data-i18n="home.services.s1.title">Transport urgent</h3>
+        <p data-i18n="home.services.s1.desc">Plecare în aceeași zi pentru livrări cu termen critic, oriunde în Europa.</p>
+        <span class="route-shield">E70 · E85</span>
+      </div>
+      <div class="card reveal reveal-delay-1">
+        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M1 15h13V6H1v9Z"/><path d="M14 9h4l4 4v2h-8V9Z"/><circle cx="5.5" cy="18" r="1.8"/><circle cx="17.5" cy="18" r="1.8"/></svg></div>
+        <h3 data-i18n="home.services.s2.title">Transport FTL</h3>
+        <p data-i18n="home.services.s2.desc">Camion complet, rută dedicată, fără opriri intermediare.</p>
+        <span class="route-shield">FTL</span>
+      </div>
+      <div class="card reveal reveal-delay-2">
+        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg></div>
+        <h3 data-i18n="home.services.s3.title">Grupaj / LTL</h3>
+        <p data-i18n="home.services.s3.desc">Consolidăm încărcături parțiale pentru costuri optimizate.</p>
+        <span class="route-shield">LTL</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROCESS ============ -->
+<section class="section-alt">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow" data-i18n="home.process.eyebrow">Cum lucrăm</div>
+      <h2 data-i18n="home.process.title">De la solicitare la livrare</h2>
+    </div>
+    <div class="process">
+      <div class="step reveal">
+        <div class="step-num">01</div>
+        <h3 data-i18n="home.process.step1.t">Solicitare</h3>
+        <p data-i18n="home.process.step1.d">Ne trimiți detaliile mărfii și ruta dorită.</p>
+      </div>
+      <div class="step reveal reveal-delay-1">
+        <div class="step-num">02</div>
+        <h3 data-i18n="home.process.step2.t">Ofertă rapidă</h3>
+        <p data-i18n="home.process.step2.d">Primești un preț ferm în cel mult câteva ore.</p>
+      </div>
+      <div class="step reveal reveal-delay-2">
+        <div class="step-num">03</div>
+        <h3 data-i18n="home.process.step3.t">Preluare</h3>
+        <p data-i18n="home.process.step3.d">Camionul ajunge la punctul de încărcare programat.</p>
+      </div>
+      <div class="step reveal reveal-delay-3">
+        <div class="step-num">04</div>
+        <h3 data-i18n="home.process.step4.t">Livrare & tracking</h3>
+        <p data-i18n="home.process.step4.d">Urmărești transportul până la destinație.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STATS ============ -->
+<section>
+  <div class="container">
+    <div class="stats-strip reveal">
+      <div class="stat-cell"><b data-count="12">0</b><span data-i18n="home.stats.s1l">Ani de activitate</span></div>
+      <div class="stat-cell"><b data-count="40" data-suffix="+">0</b><span data-i18n="home.stats.s2l">Vehicule în flotă</span></div>
+      <div class="stat-cell"><b data-count="15">0</b><span data-i18n="home.stats.s3l">Țări europene</span></div>
+      <div class="stat-cell"><b data-count="2400" data-suffix="+">0</b><span data-i18n="home.stats.s4l">Transporturi anual</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA ============ -->
+<section style="padding-top:0;">
+  <div class="container">
+    <div class="cta-banner reveal">
+      <div>
+        <h2 data-i18n="home.cta.title">Ai marfă de mutat urgent?</h2>
+        <p data-i18n="home.cta.desc">Trimite-ne ruta și termenul limită. Revenim cu o soluție în cel mai scurt timp.</p>
+      </div>
+      <div class="cta-actions">
+        <a href="tel:+40770539975" class="btn btn-primary"><span data-i18n="home.cta.btn1">Sună acum</span></a>
+        <a href="mailto:transitourcargo@gmail.com" class="btn btn-ghost"><span data-i18n="home.cta.btn2">Trimite email</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand">
+          <svg class="brand-mark" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="markGrad" x1="6" y1="10" x2="58" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#6E9CFF"/>
+      <stop offset="0.5" stop-color="#2E5EEA"/>
+      <stop offset="1" stop-color="#0F2D7A"/>
+    </linearGradient>
+  </defs>
+
+  <circle cx="30" cy="32" r="17" fill="none" stroke="#3A517A" stroke-width="1.4" opacity="0.6"/>
+  <ellipse cx="30" cy="32" rx="7" ry="17" fill="none" stroke="#3A517A" stroke-width="1" opacity="0.45"/>
+  <path d="M13 26 H47" stroke="#3A517A" stroke-width="1" opacity="0.4"/>
+  <path d="M13 38 H47" stroke="#3A517A" stroke-width="1" opacity="0.4"/>
+
+  <path d="M4 44 C18 40, 30 30, 40 16 C41 15, 43 15, 42.5 17 C34 32, 21 43, 6 48 C4.5 48.5, 3 46, 4 44 Z" fill="url(#markGrad)"/>
+  <path d="M12 50 C26 46, 38 36, 48 22 C49 20.5, 51 20.5, 50 22.5 C41 38, 28 49, 14 54 C12.5 54.5, 11 52, 12 50 Z" fill="url(#markGrad)" opacity="0.85"/>
+  <path d="M22 54 C34 50, 45 41, 54 28 C55 26.5, 57 27, 56 29 C47 43, 35 53, 24 57.5 C22.5 58, 21 55.8, 22 54 Z" fill="url(#markGrad)" opacity="0.65"/>
+
+  <circle cx="53" cy="15" r="2.6" fill="#F5A623"/>
+</svg>
+          <span class="brand-text"><b>Transitour</b> Cargo</span>
+        </a>
+        <p data-i18n="footer.tagline">Transport rutier urgent, coordonat cu precizie, de la preluare până la semnătura de livrare.</p>
+      </div>
+      <div>
+        <h4 data-i18n="footer.nav">Navigare</h4>
+        <ul>
+          <li><a href="index.html" data-i18n="nav.home">Acasă</a></li>
+          <li><a href="services.html" data-i18n="nav.services">Servicii</a></li>
+          <li><a href="fleet.html" data-i18n="nav.fleet">Flotă</a></li>
+          <li><a href="about.html" data-i18n="nav.about">Despre noi</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="footer.services">Servicii</h4>
+        <ul>
+          <li><a href="services.html" data-i18n="services.s1.title">Transport urgent</a></li>
+          <li><a href="services.html" data-i18n="services.s2.title">Transport FTL</a></li>
+          <li><a href="services.html" data-i18n="services.s3.title">Grupaj / LTL</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="footer.contact">Contact</h4>
+        <ul>
+          <li><a href="tel:+40770539975" class="mono">+40 770 539 975</a></li>
+          <li><a href="mailto:transitourcargo@gmail.com">transitourcargo@gmail.com</a></li>
+          <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Transitour Cargo. <span data-i18n="footer.rights">Toate drepturile rezervate.</span></span>
+      <span class="mono">TRANSPORT URGENT · RO → EU</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+window.TRANSLATIONS = {
+  ro: {
+    "nav.home": "Acasă",
+    "nav.services": "Servicii",
+    "nav.fleet": "Flotă",
+    "nav.about": "Despre noi",
+    "nav.contact": "Contact",
+    "nav.quote": "Cere ofertă",
+
+    "hero.eyebrow": "Transport rutier internațional · Marfă urgentă",
+    "hero.title1": "Marfa ta,",
+    "hero.title2": "livrată la",
+    "hero.title3": "timp. Mereu.",
+    "hero.lede": "Transitour Cargo coordonează transport rutier urgent în Europa — plecări rapide, tracking activ și șoferi care cunosc fiecare graniță pe dinafară.",
+    "hero.cta1": "Cere o ofertă",
+    "hero.cta2": "Vezi serviciile",
+    "hero.stat1n": "24/7", "hero.stat1l": "Dispecerat activ",
+    "hero.stat2n": "15+", "hero.stat2l": "Țări deservite",
+    "hero.stat3n": "48h", "hero.stat3l": "Timp mediu graniță",
+    "hero.panel.live": "Transport activ",
+    "hero.panel.from": "Bucur.",
+    "hero.panel.to": "Munch.",
+    "hero.panel.eta.l": "ETA estimat", "hero.panel.eta.v": "18:40",
+    "hero.panel.status.l": "Status", "hero.panel.status.v": "În tranzit",
+    "hero.panel.driver.l": "Șofer", "hero.panel.driver.v": "M. Ionescu",
+    "hero.panel.temp.l": "Tip marfă", "hero.panel.temp.v": "General",
+
+    "home.services.eyebrow": "Ce facem",
+    "home.services.title": "Servicii construite pentru viteză",
+    "home.services.lede": "De la o singură paletă la un camion complet, mișcăm marfă acolo unde trebuie, exact când trebuie.",
+    "home.services.s1.title": "Transport urgent",
+    "home.services.s1.desc": "Plecare în aceeași zi pentru livrări cu termen critic, oriunde în Europa.",
+    "home.services.s2.title": "Transport FTL",
+    "home.services.s2.desc": "Camion complet, rută dedicată, fără opriri intermediare.",
+    "home.services.s3.title": "Grupaj / LTL",
+    "home.services.s3.desc": "Consolidăm încărcături parțiale pentru costuri optimizate.",
+
+    "home.process.eyebrow": "Cum lucrăm",
+    "home.process.title": "De la solicitare la livrare",
+    "home.process.step1.t": "Solicitare", "home.process.step1.d": "Ne trimiți detaliile mărfii și ruta dorită.",
+    "home.process.step2.t": "Ofertă rapidă", "home.process.step2.d": "Primești un preț ferm în cel mult câteva ore.",
+    "home.process.step3.t": "Preluare", "home.process.step3.d": "Camionul ajunge la punctul de încărcare programat.",
+    "home.process.step4.t": "Livrare & tracking", "home.process.step4.d": "Urmărești transportul până la destinație.",
+
+    "home.stats.s1n": "12", "home.stats.s1l": "Ani de activitate",
+    "home.stats.s2n": "40+", "home.stats.s2l": "Vehicule în flotă",
+    "home.stats.s3n": "15", "home.stats.s3l": "Țări europene",
+    "home.stats.s4n": "2.400+", "home.stats.s4l": "Transporturi anual",
+
+    "home.cta.title": "Ai marfă de mutat urgent?",
+    "home.cta.desc": "Trimite-ne ruta și termenul limită. Revenim cu o soluție în cel mai scurt timp.",
+    "home.cta.btn1": "Sună acum",
+    "home.cta.btn2": "Trimite email",
+
+    "page.services.crumb": "Servicii",
+    "page.services.title": "Servicii de transport",
+    "page.services.lede": "Soluții de transport rutier adaptate fiecărui tip de marfă și fiecărui termen limită.",
+    "services.s1.title": "Transport urgent",
+    "services.s1.desc": "Pentru marfa care nu poate aștepta. Plecare în regim de urgență, rută directă, actualizări constante pe parcursul transportului.",
+    "services.s2.title": "Transport FTL (camion complet)",
+    "services.s2.desc": "Camionul este dedicat exclusiv mărfii tale, fără opriri sau consolidări — cel mai rapid mod de a acoperi o rută directă.",
+    "services.s3.title": "Grupaj / LTL",
+    "services.s3.desc": "Pentru volume mai mici, combinăm mai multe încărcături pe aceeași rută pentru un cost redus, fără compromisuri pe termen de livrare.",
+    "services.s4.title": "Transport internațional",
+    "services.s4.desc": "Rute regulate spre și dinspre principalele hub-uri europene, cu documentație vamală gestionată integral de echipa noastră.",
+    "services.s5.title": "Depozitare temporară",
+    "services.s5.desc": "Spațiu de depozitare pe termen scurt pentru marfa aflată în tranzit între două curse.",
+    "services.s6.title": "Tracking live",
+    "services.s6.desc": "Acces la statusul transportului în timp real, de la preluare până la semnătura de livrare.",
+
+    "page.fleet.crumb": "Flotă",
+    "page.fleet.title": "Flota noastră",
+    "page.fleet.lede": "Vehicule întreținute constant, pregătite pentru rute lungi și termene strânse.",
+    "fleet.v1.title": "Camion prelată 13,6m",
+    "fleet.v1.cap": "Capacitate", "fleet.v1.capv": "24 paleți",
+    "fleet.v1.load": "Sarcină utilă", "fleet.v1.loadv": "24.000 kg",
+    "fleet.v1.use": "Recomandat pentru", "fleet.v1.usev": "FTL, transport general",
+    "fleet.v2.title": "Camion frigorific",
+    "fleet.v2.cap": "Capacitate", "fleet.v2.capv": "20 paleți",
+    "fleet.v2.load": "Sarcină utilă", "fleet.v2.loadv": "20.000 kg",
+    "fleet.v2.use": "Recomandat pentru", "fleet.v2.usev": "Marfă cu temperatură controlată",
+    "fleet.v3.title": "Camionetă 3,5t",
+    "fleet.v3.cap": "Capacitate", "fleet.v3.capv": "6 paleți",
+    "fleet.v3.load": "Sarcină utilă", "fleet.v3.loadv": "1.500 kg",
+    "fleet.v3.use": "Recomandat pentru", "fleet.v3.usev": "Livrări urgente, volum redus",
+    "fleet.v4.title": "Camion cu platformă",
+    "fleet.v4.cap": "Capacitate", "fleet.v4.capv": "Variabilă",
+    "fleet.v4.load": "Sarcină utilă", "fleet.v4.loadv": "22.000 kg",
+    "fleet.v4.use": "Recomandat pentru", "fleet.v4.usev": "Marfă supradimensionată",
+    "fleet.countries.title": "Țări deservite",
+
+    "page.about.crumb": "Despre noi",
+    "page.about.title": "Despre Transitour Cargo",
+    "page.about.lede": "Construim o rețea de transport rutier de încredere, condusă de oameni care înțeleg presiunea unui termen limită.",
+    "about.story.eyebrow": "Povestea noastră",
+    "about.story.title": "Pornit dintr-o singură cursă",
+    "about.story.p1": "Transitour Cargo a pornit de la o observație simplă: prea multe transporturi urgente ajungeau blocate în planificări rigide. Am construit o operațiune flexibilă, capabilă să reacționeze rapid când clientul are nevoie de o soluție azi, nu peste o săptămână.",
+    "about.story.p2": "Astăzi coordonăm rute regulate către principalele hub-uri economice din Europa, păstrând aceeași atenție la detaliu care a definit prima noastră cursă.",
+    "about.timeline.eyebrow": "Parcurs",
+    "about.timeline.title": "Etape cheie",
+    "about.tl1.y": "Anul 1", "about.tl1.t": "Înființare", "about.tl1.d": "Primele curse interne, flotă restrânsă, focus pe fiabilitate.",
+    "about.tl2.y": "Anul 3", "about.tl2.t": "Extindere internațională", "about.tl2.d": "Primele rute regulate în afara țării, parteneriate noi de-a lungul coridoarelor europene.",
+    "about.tl3.y": "Anul 7", "about.tl3.t": "Flotă extinsă", "about.tl3.d": "Diversificare a tipurilor de vehicule pentru a acoperi marfă generală, refrigerată și supradimensionată.",
+    "about.tl4.y": "Prezent", "about.tl4.t": "Rețea consolidată", "about.tl4.d": "Operare zilnică pe rute fixe și la cerere, în peste 15 țări europene.",
+    "about.values.eyebrow": "Ce ne ghidează",
+    "about.values.title": "Valorile noastre",
+    "about.v1.t": "Punctualitate", "about.v1.d": "Fiecare oră contează. Planificăm rute cu marjă reală pentru neprevăzut.",
+    "about.v2.t": "Transparență", "about.v2.d": "Status clar al transportului, fără actualizări vagi sau întârzieri necomunicate.",
+    "about.v3.t": "Siguranță", "about.v3.d": "Vehicule verificate constant și șoferi instruiți pentru rute internaționale.",
+    "about.v4.t": "Flexibilitate", "about.v4.d": "Ne adaptăm la termene strânse și rute neplanificate.",
+
+    "page.contact.crumb": "Contact",
+    "page.contact.title": "Hai să vorbim",
+    "page.contact.lede": "Spune-ne ce marfă trebuie mutată și până când. Revenim rapid cu o soluție.",
+    "contact.form.name": "Nume complet",
+    "contact.form.company": "Companie",
+    "contact.form.email": "Email",
+    "contact.form.phone": "Telefon",
+    "contact.form.route": "Rută (de la — până la)",
+    "contact.form.message": "Detalii marfă",
+    "contact.form.submit": "Trimite solicitarea",
+    "contact.info.phone.l": "Telefon",
+    "contact.info.email.l": "Email",
+    "contact.info.hours.l": "Program dispecerat",
+    "contact.info.hours.v": "Disponibil 24/7",
+    "contact.info.base.l": "Bază operațională",
+    "contact.info.base.v": "România",
+
+    "footer.tagline": "Transport rutier urgent, coordonat cu precizie, de la preluare până la semnătura de livrare.",
+    "footer.nav": "Navigare",
+    "footer.services": "Servicii",
+    "footer.contact": "Contact",
+    "footer.rights": "Toate drepturile rezervate.",
+  },
+
+  es: {
+    "nav.home": "Inicio",
+    "nav.services": "Servicios",
+    "nav.fleet": "Flota",
+    "nav.about": "Nosotros",
+    "nav.contact": "Contacto",
+    "nav.quote": "Pedir presupuesto",
+
+    "hero.eyebrow": "Transporte internacional por carretera · Carga urgente",
+    "hero.title1": "Tu carga,",
+    "hero.title2": "entregada",
+    "hero.title3": "a tiempo. Siempre.",
+    "hero.lede": "Transitour Cargo coordina transporte urgente por carretera en Europa — salidas rápidas, seguimiento activo y conductores que conocen cada frontera al detalle.",
+    "hero.cta1": "Pedir presupuesto",
+    "hero.cta2": "Ver servicios",
+    "hero.stat1n": "24/7", "hero.stat1l": "Despacho activo",
+    "hero.stat2n": "15+", "hero.stat2l": "Países cubiertos",
+    "hero.stat3n": "48h", "hero.stat3l": "Tiempo medio frontera",
+    "hero.panel.live": "Transporte activo",
+    "hero.panel.from": "Buc.",
+    "hero.panel.to": "Múnich",
+    "hero.panel.eta.l": "ETA estimada", "hero.panel.eta.v": "18:40",
+    "hero.panel.status.l": "Estado", "hero.panel.status.v": "En tránsito",
+    "hero.panel.driver.l": "Conductor", "hero.panel.driver.v": "M. Ionescu",
+    "hero.panel.temp.l": "Tipo de carga", "hero.panel.temp.v": "General",
+
+    "home.services.eyebrow": "Qué hacemos",
+    "home.services.title": "Servicios pensados para la velocidad",
+    "home.services.lede": "Desde un solo palé hasta un camión completo, movemos la carga donde hace falta, cuando hace falta.",
+    "home.services.s1.title": "Transporte urgente",
+    "home.services.s1.desc": "Salida el mismo día para entregas con plazo crítico en cualquier punto de Europa.",
+    "home.services.s2.title": "Transporte FTL",
+    "home.services.s2.desc": "Camión completo, ruta dedicada, sin paradas intermedias.",
+    "home.services.s3.title": "Grupaje / LTL",
+    "home.services.s3.desc": "Consolidamos cargas parciales para optimizar costes.",
+
+    "home.process.eyebrow": "Cómo trabajamos",
+    "home.process.title": "De la solicitud a la entrega",
+    "home.process.step1.t": "Solicitud", "home.process.step1.d": "Nos envías los datos de la carga y la ruta deseada.",
+    "home.process.step2.t": "Presupuesto rápido", "home.process.step2.d": "Recibes un precio firme en pocas horas.",
+    "home.process.step3.t": "Recogida", "home.process.step3.d": "El camión llega al punto de carga programado.",
+    "home.process.step4.t": "Entrega y seguimiento", "home.process.step4.d": "Sigues el transporte hasta el destino.",
+
+    "home.stats.s1n": "12", "home.stats.s1l": "Años de actividad",
+    "home.stats.s2n": "40+", "home.stats.s2l": "Vehículos en flota",
+    "home.stats.s3n": "15", "home.stats.s3l": "Países europeos",
+    "home.stats.s4n": "2.400+", "home.stats.s4l": "Transportes al año",
+
+    "home.cta.title": "¿Tienes carga urgente que mover?",
+    "home.cta.desc": "Envíanos la ruta y el plazo. Te respondemos con una solución lo antes posible.",
+    "home.cta.btn1": "Llamar ahora",
+    "home.cta.btn2": "Enviar email",
+
+    "page.services.crumb": "Servicios",
+    "page.services.title": "Servicios de transporte",
+    "page.services.lede": "Soluciones de transporte por carretera adaptadas a cada tipo de carga y cada plazo.",
+    "services.s1.title": "Transporte urgente",
+    "services.s1.desc": "Para la carga que no puede esperar. Salida urgente, ruta directa y actualizaciones constantes durante el trayecto.",
+    "services.s2.title": "Transporte FTL (camión completo)",
+    "services.s2.desc": "El camión se dedica exclusivamente a tu carga, sin paradas ni consolidaciones — la forma más rápida de cubrir una ruta directa.",
+    "services.s3.title": "Grupaje / LTL",
+    "services.s3.desc": "Para volúmenes menores, combinamos varias cargas en la misma ruta para reducir costes sin comprometer el plazo de entrega.",
+    "services.s4.title": "Transporte internacional",
+    "services.s4.desc": "Rutas regulares hacia y desde los principales centros económicos de Europa, con la documentación aduanera gestionada por nuestro equipo.",
+    "services.s5.title": "Almacenamiento temporal",
+    "services.s5.desc": "Espacio de almacenamiento a corto plazo para carga en tránsito entre dos trayectos.",
+    "services.s6.title": "Seguimiento en vivo",
+    "services.s6.desc": "Acceso al estado del transporte en tiempo real, desde la recogida hasta la firma de entrega.",
+
+    "page.fleet.crumb": "Flota",
+    "page.fleet.title": "Nuestra flota",
+    "page.fleet.lede": "Vehículos con mantenimiento constante, preparados para rutas largas y plazos ajustados.",
+    "fleet.v1.title": "Camión lona 13,6m",
+    "fleet.v1.cap": "Capacidad", "fleet.v1.capv": "24 palés",
+    "fleet.v1.load": "Carga útil", "fleet.v1.loadv": "24.000 kg",
+    "fleet.v1.use": "Recomendado para", "fleet.v1.usev": "FTL, carga general",
+    "fleet.v2.title": "Camión frigorífico",
+    "fleet.v2.cap": "Capacidad", "fleet.v2.capv": "20 palés",
+    "fleet.v2.load": "Carga útil", "fleet.v2.loadv": "20.000 kg",
+    "fleet.v2.use": "Recomendado para", "fleet.v2.usev": "Carga con temperatura controlada",
+    "fleet.v3.title": "Furgón 3,5t",
+    "fleet.v3.cap": "Capacidad", "fleet.v3.capv": "6 palés",
+    "fleet.v3.load": "Carga útil", "fleet.v3.loadv": "1.500 kg",
+    "fleet.v3.use": "Recomendado para", "fleet.v3.usev": "Entregas urgentes, poco volumen",
+    "fleet.v4.title": "Camión plataforma",
+    "fleet.v4.cap": "Capacidad", "fleet.v4.capv": "Variable",
+    "fleet.v4.load": "Carga útil", "fleet.v4.loadv": "22.000 kg",
+    "fleet.v4.use": "Recomendado para", "fleet.v4.usev": "Carga sobredimensionada",
+    "fleet.countries.title": "Países cubiertos",
+
+    "page.about.crumb": "Nosotros",
+    "page.about.title": "Sobre Transitour Cargo",
+    "page.about.lede": "Construimos una red de transporte por carretera fiable, dirigida por personas que entienden la presión de un plazo.",
+    "about.story.eyebrow": "Nuestra historia",
+    "about.story.title": "Nacida de un solo trayecto",
+    "about.story.p1": "Transitour Cargo nació de una observación simple: demasiados transportes urgentes quedaban atrapados en planificaciones rígidas. Construimos una operación flexible, capaz de reaccionar rápido cuando el cliente necesita una solución hoy, no la semana que viene.",
+    "about.story.p2": "Hoy coordinamos rutas regulares hacia los principales centros económicos de Europa, manteniendo la misma atención al detalle que definió nuestro primer trayecto.",
+    "about.timeline.eyebrow": "Trayectoria",
+    "about.timeline.title": "Hitos clave",
+    "about.tl1.y": "Año 1", "about.tl1.t": "Fundación", "about.tl1.d": "Primeros trayectos nacionales, flota reducida, enfoque en la fiabilidad.",
+    "about.tl2.y": "Año 3", "about.tl2.t": "Expansión internacional", "about.tl2.d": "Primeras rutas regulares fuera del país, nuevas alianzas a lo largo de corredores europeos.",
+    "about.tl3.y": "Año 7", "about.tl3.t": "Flota ampliada", "about.tl3.d": "Diversificación de vehículos para cubrir carga general, refrigerada y sobredimensionada.",
+    "about.tl4.y": "Actualidad", "about.tl4.t": "Red consolidada", "about.tl4.d": "Operación diaria en rutas fijas y bajo demanda, en más de 15 países europeos.",
+    "about.values.eyebrow": "Qué nos guía",
+    "about.values.title": "Nuestros valores",
+    "about.v1.t": "Puntualidad", "about.v1.d": "Cada hora cuenta. Planificamos rutas con margen real para imprevistos.",
+    "about.v2.t": "Transparencia", "about.v2.d": "Estado claro del transporte, sin actualizaciones vagas ni retrasos sin comunicar.",
+    "about.v3.t": "Seguridad", "about.v3.d": "Vehículos revisados constantemente y conductores formados para rutas internacionales.",
+    "about.v4.t": "Flexibilidad", "about.v4.d": "Nos adaptamos a plazos ajustados y rutas imprevistas.",
+
+    "page.contact.crumb": "Contacto",
+    "page.contact.title": "Hablemos",
+    "page.contact.lede": "Cuéntanos qué carga hay que mover y para cuándo. Te respondemos rápido con una solución.",
+    "contact.form.name": "Nombre completo",
+    "contact.form.company": "Empresa",
+    "contact.form.email": "Email",
+    "contact.form.phone": "Teléfono",
+    "contact.form.route": "Ruta (origen — destino)",
+    "contact.form.message": "Detalles de la carga",
+    "contact.form.submit": "Enviar solicitud",
+    "contact.info.phone.l": "Teléfono",
+    "contact.info.email.l": "Email",
+    "contact.info.hours.l": "Horario de despacho",
+    "contact.info.hours.v": "Disponible 24/7",
+    "contact.info.base.l": "Base operativa",
+    "contact.info.base.v": "Rumanía",
+
+    "footer.tagline": "Transporte urgente por carretera, coordinado con precisión, desde la recogida hasta la firma de entrega.",
+    "footer.nav": "Navegación",
+    "footer.services": "Servicios",
+    "footer.contact": "Contacto",
+    "footer.rights": "Todos los derechos reservados.",
+  },
+
+  en: {
+    "nav.home": "Home",
+    "nav.services": "Services",
+    "nav.fleet": "Fleet",
+    "nav.about": "About",
+    "nav.contact": "Contact",
+    "nav.quote": "Get a quote",
+
+    "hero.eyebrow": "International road freight · Urgent cargo",
+    "hero.title1": "Your cargo,",
+    "hero.title2": "delivered",
+    "hero.title3": "on time. Always.",
+    "hero.lede": "Transitour Cargo coordinates urgent road freight across Europe — fast departures, active tracking, and drivers who know every border crossing by heart.",
+    "hero.cta1": "Get a quote",
+    "hero.cta2": "View services",
+    "hero.stat1n": "24/7", "hero.stat1l": "Live dispatch",
+    "hero.stat2n": "15+", "hero.stat2l": "Countries covered",
+    "hero.stat3n": "48h", "hero.stat3l": "Avg. border time",
+    "hero.panel.live": "Active shipment",
+    "hero.panel.from": "Buch.",
+    "hero.panel.to": "Munich",
+    "hero.panel.eta.l": "Estimated ETA", "hero.panel.eta.v": "18:40",
+    "hero.panel.status.l": "Status", "hero.panel.status.v": "In transit",
+    "hero.panel.driver.l": "Driver", "hero.panel.driver.v": "M. Ionescu",
+    "hero.panel.temp.l": "Cargo type", "hero.panel.temp.v": "General freight",
+
+    "home.services.eyebrow": "What we do",
+    "home.services.title": "Services built for speed",
+    "home.services.lede": "From a single pallet to a full truckload, we move cargo where it needs to be, exactly when it needs to be there.",
+    "home.services.s1.title": "Urgent freight",
+    "home.services.s1.desc": "Same-day departure for time-critical deliveries anywhere in Europe.",
+    "home.services.s2.title": "FTL transport",
+    "home.services.s2.desc": "Full truckload, dedicated route, no intermediate stops.",
+    "home.services.s3.title": "Groupage / LTL",
+    "home.services.s3.desc": "We consolidate partial loads for optimized costs.",
+
+    "home.process.eyebrow": "How we work",
+    "home.process.title": "From request to delivery",
+    "home.process.step1.t": "Request", "home.process.step1.d": "You send us the cargo details and the route you need.",
+    "home.process.step2.t": "Fast quote", "home.process.step2.d": "You get a firm price within a few hours.",
+    "home.process.step3.t": "Pickup", "home.process.step3.d": "The truck arrives at the scheduled loading point.",
+    "home.process.step4.t": "Delivery & tracking", "home.process.step4.d": "You follow the shipment through to destination.",
+
+    "home.stats.s1n": "12", "home.stats.s1l": "Years in operation",
+    "home.stats.s2n": "40+", "home.stats.s2l": "Vehicles in fleet",
+    "home.stats.s3n": "15", "home.stats.s3l": "European countries",
+    "home.stats.s4n": "2,400+", "home.stats.s4l": "Shipments per year",
+
+    "home.cta.title": "Have urgent cargo to move?",
+    "home.cta.desc": "Send us the route and the deadline. We'll come back with a solution as fast as possible.",
+    "home.cta.btn1": "Call now",
+    "home.cta.btn2": "Send email",
+
+    "page.services.crumb": "Services",
+    "page.services.title": "Transport services",
+    "page.services.lede": "Road freight solutions adapted to every cargo type and every deadline.",
+    "services.s1.title": "Urgent freight",
+    "services.s1.desc": "For cargo that can't wait. Urgent dispatch, direct route, constant updates throughout the journey.",
+    "services.s2.title": "FTL (full truckload)",
+    "services.s2.desc": "The truck is dedicated exclusively to your cargo, no stops or consolidation — the fastest way to cover a direct route.",
+    "services.s3.title": "Groupage / LTL",
+    "services.s3.desc": "For smaller volumes, we combine multiple loads on the same route to reduce cost without compromising delivery time.",
+    "services.s4.title": "International transport",
+    "services.s4.desc": "Regular routes to and from major European economic hubs, with customs documentation fully managed by our team.",
+    "services.s5.title": "Short-term storage",
+    "services.s5.desc": "Short-term storage space for cargo in transit between two runs.",
+    "services.s6.title": "Live tracking",
+    "services.s6.desc": "Access to real-time shipment status, from pickup through to the delivery signature.",
+
+    "page.fleet.crumb": "Fleet",
+    "page.fleet.title": "Our fleet",
+    "page.fleet.lede": "Constantly maintained vehicles, ready for long routes and tight deadlines.",
+    "fleet.v1.title": "13.6m curtain-side truck",
+    "fleet.v1.cap": "Capacity", "fleet.v1.capv": "24 pallets",
+    "fleet.v1.load": "Payload", "fleet.v1.loadv": "24,000 kg",
+    "fleet.v1.use": "Recommended for", "fleet.v1.usev": "FTL, general cargo",
+    "fleet.v2.title": "Refrigerated truck",
+    "fleet.v2.cap": "Capacity", "fleet.v2.capv": "20 pallets",
+    "fleet.v2.load": "Payload", "fleet.v2.loadv": "20,000 kg",
+    "fleet.v2.use": "Recommended for", "fleet.v2.usev": "Temperature-controlled cargo",
+    "fleet.v3.title": "3.5t van",
+    "fleet.v3.cap": "Capacity", "fleet.v3.capv": "6 pallets",
+    "fleet.v3.load": "Payload", "fleet.v3.loadv": "1,500 kg",
+    "fleet.v3.use": "Recommended for", "fleet.v3.usev": "Urgent deliveries, low volume",
+    "fleet.v4.title": "Flatbed truck",
+    "fleet.v4.cap": "Capacity", "fleet.v4.capv": "Variable",
+    "fleet.v4.load": "Payload", "fleet.v4.loadv": "22,000 kg",
+    "fleet.v4.use": "Recommended for", "fleet.v4.usev": "Oversized cargo",
+    "fleet.countries.title": "Countries covered",
+
+    "page.about.crumb": "About",
+    "page.about.title": "About Transitour Cargo",
+    "page.about.lede": "We're building a reliable road freight network, run by people who understand the pressure of a deadline.",
+    "about.story.eyebrow": "Our story",
+    "about.story.title": "Started from a single run",
+    "about.story.p1": "Transitour Cargo started from a simple observation: too many urgent shipments were getting stuck in rigid planning. We built a flexible operation, able to react fast when a client needs a solution today, not next week.",
+    "about.story.p2": "Today we coordinate regular routes to major economic hubs across Europe, keeping the same attention to detail that defined our first run.",
+    "about.timeline.eyebrow": "Journey",
+    "about.timeline.title": "Key milestones",
+    "about.tl1.y": "Year 1", "about.tl1.t": "Founded", "about.tl1.d": "First domestic runs, small fleet, focus on reliability.",
+    "about.tl2.y": "Year 3", "about.tl2.t": "International expansion", "about.tl2.d": "First regular routes abroad, new partnerships along European corridors.",
+    "about.tl3.y": "Year 7", "about.tl3.t": "Fleet expanded", "about.tl3.d": "Vehicle diversification to cover general, refrigerated and oversized cargo.",
+    "about.tl4.y": "Today", "about.tl4.t": "Consolidated network", "about.tl4.d": "Daily operation on fixed and on-demand routes across 15+ European countries.",
+    "about.values.eyebrow": "What guides us",
+    "about.values.title": "Our values",
+    "about.v1.t": "Punctuality", "about.v1.d": "Every hour counts. We plan routes with real margin for the unexpected.",
+    "about.v2.t": "Transparency", "about.v2.d": "Clear shipment status, no vague updates or uncommunicated delays.",
+    "about.v3.t": "Safety", "about.v3.d": "Constantly inspected vehicles and drivers trained for international routes.",
+    "about.v4.t": "Flexibility", "about.v4.d": "We adapt to tight deadlines and unplanned routes.",
+
+    "page.contact.crumb": "Contact",
+    "page.contact.title": "Let's talk",
+    "page.contact.lede": "Tell us what cargo needs to move and by when. We'll get back to you fast with a solution.",
+    "contact.form.name": "Full name",
+    "contact.form.company": "Company",
+    "contact.form.email": "Email",
+    "contact.form.phone": "Phone",
+    "contact.form.route": "Route (from — to)",
+    "contact.form.message": "Cargo details",
+    "contact.form.submit": "Send request",
+    "contact.info.phone.l": "Phone",
+    "contact.info.email.l": "Email",
+    "contact.info.hours.l": "Dispatch hours",
+    "contact.info.hours.v": "Available 24/7",
+    "contact.info.base.l": "Operating base",
+    "contact.info.base.v": "Romania",
+
+    "footer.tagline": "Urgent road freight, coordinated with precision, from pickup to the delivery signature.",
+    "footer.nav": "Navigation",
+    "footer.services": "Services",
+    "footer.contact": "Contact",
+    "footer.rights": "All rights reserved.",
+  }
+};
+
+</script>
+<script>
+/* ==========================================================================
+   TRANSITOUR CARGO — main.js
+   i18n switching, nav behavior, scroll reveals, counters.
+   ========================================================================== */
+
+(function () {
+  const SUPPORTED_LANGS = ['ro', 'es', 'en'];
+  const DEFAULT_LANG = 'ro';
+
+  function getStoredLang() {
+    try {
+      const stored = localStorage.getItem('transitour_lang');
+      if (stored && SUPPORTED_LANGS.includes(stored)) return stored;
+    } catch (e) { /* localStorage unavailable */ }
+    const nav = (navigator.language || '').slice(0, 2).toLowerCase();
+    if (SUPPORTED_LANGS.includes(nav)) return nav;
+    return DEFAULT_LANG;
+  }
+
+  function setStoredLang(lang) {
+    try { localStorage.setItem('transitour_lang', lang); } catch (e) { /* ignore */ }
+  }
+
+  function splitLineWords(line, lineIdx) {
+    const text = line.textContent;
+    line.textContent = '';
+    text.split(' ').filter(Boolean).forEach((word, i) => {
+      const span = document.createElement('span');
+      span.textContent = word + '\u00A0';
+      span.style.animationDelay = `${0.15 + lineIdx * 0.12 + i * 0.06}s`;
+      line.appendChild(span);
+    });
+  }
+
+  function applyTranslations(lang) {
+    const dict = (window.TRANSLATIONS && window.TRANSLATIONS[lang]) || {};
+    document.documentElement.setAttribute('lang', lang);
+
+    document.querySelectorAll('[data-i18n]').forEach((el) => {
+      const key = el.getAttribute('data-i18n');
+      if (dict[key] !== undefined) {
+        el.textContent = dict[key];
+      }
+    });
+
+    document.querySelectorAll('[data-i18n-placeholder]').forEach((el) => {
+      const key = el.getAttribute('data-i18n-placeholder');
+      if (dict[key] !== undefined) {
+        el.setAttribute('placeholder', dict[key]);
+      }
+    });
+
+    document.querySelectorAll('.lang-switch button').forEach((btn) => {
+      btn.classList.toggle('active', btn.getAttribute('data-lang') === lang);
+    });
+
+    document.querySelectorAll('.word-line').forEach((line, idx) => splitLineWords(line, idx));
+  }
+
+  function initLangSwitch() {
+    const lang = getStoredLang();
+    applyTranslations(lang);
+
+    document.querySelectorAll('.lang-switch button').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const newLang = btn.getAttribute('data-lang');
+        setStoredLang(newLang);
+        applyTranslations(newLang);
+      });
+    });
+  }
+
+  function initNav() {
+    const toggle = document.querySelector('.nav-toggle');
+    const panel = document.querySelector('.nav-mobile-panel');
+    if (toggle && panel) {
+      toggle.addEventListener('click', () => {
+        panel.classList.toggle('open');
+      });
+      panel.querySelectorAll('a').forEach((a) => {
+        a.addEventListener('click', () => panel.classList.remove('open'));
+      });
+    }
+
+    // mark active nav link based on current page
+    const path = window.location.pathname.split('/').pop() || 'index.html';
+    document.querySelectorAll('.nav-links a, .nav-mobile-panel a').forEach((a) => {
+      const href = a.getAttribute('href');
+      if (href === path || (path === '' && href === 'index.html')) {
+        a.classList.add('active');
+      }
+    });
+  }
+
+  function initReveals() {
+    const items = document.querySelectorAll('.reveal');
+    if (!('IntersectionObserver' in window) || items.length === 0) {
+      items.forEach((el) => el.classList.add('visible'));
+      return;
+    }
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.15 }
+    );
+    items.forEach((el) => observer.observe(el));
+  }
+
+  function initRouteDraw() {
+    document.querySelectorAll('.route-path').forEach((path) => {
+      path.classList.add('drawing');
+    });
+  }
+
+  function initCounters() {
+    const nodes = document.querySelectorAll('[data-count]');
+    if (nodes.length === 0) return;
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          const el = entry.target;
+          const target = parseFloat(el.getAttribute('data-count'));
+          const suffix = el.getAttribute('data-suffix') || '';
+          const duration = 1400;
+          const start = performance.now();
+          function tick(now) {
+            const p = Math.min((now - start) / duration, 1);
+            const eased = 1 - Math.pow(1 - p, 3);
+            const val = Math.round(target * eased);
+            el.textContent = val.toLocaleString('en-US') + suffix;
+            if (p < 1) requestAnimationFrame(tick);
+          }
+          requestAnimationFrame(tick);
+          observer.unobserve(el);
+        });
+      },
+      { threshold: 0.5 }
+    );
+    nodes.forEach((el) => observer.observe(el));
+  }
+
+  function initNavShrink() {
+    const nav = document.querySelector('.nav');
+    if (!nav) return;
+    window.addEventListener('scroll', () => {
+      nav.style.borderBottomColor = window.scrollY > 12 ? 'var(--panel-border)' : 'transparent';
+    });
+  }
+
+  function initCursorGlow() {
+    if (window.matchMedia('(hover: none)').matches) return;
+    const glow = document.createElement('div');
+    glow.className = 'cursor-glow';
+    document.body.appendChild(glow);
+    let raf = null;
+    window.addEventListener('mousemove', (e) => {
+      glow.classList.add('active');
+      if (raf) return;
+      raf = requestAnimationFrame(() => {
+        glow.style.transform = `translate(${e.clientX}px, ${e.clientY}px) translate(-50%, -50%)`;
+        raf = null;
+      });
+    });
+    window.addEventListener('mouseleave', () => glow.classList.remove('active'));
+  }
+
+  function initPanelTilt() {
+    const panel = document.querySelector('.hero-panel');
+    if (!panel || window.matchMedia('(hover: none)').matches) return;
+    panel.addEventListener('mousemove', (e) => {
+      const rect = panel.getBoundingClientRect();
+      const px = (e.clientX - rect.left) / rect.width - 0.5;
+      const py = (e.clientY - rect.top) / rect.height - 0.5;
+      panel.style.transform = `perspective(900px) rotateY(${px * 8}deg) rotateX(${-py * 8}deg) translateZ(0)`;
+    });
+    panel.addEventListener('mouseleave', () => {
+      panel.style.transform = 'perspective(900px) rotateY(0deg) rotateX(0deg)';
+    });
+  }
+
+  function initCardSpotlight() {
+    if (window.matchMedia('(hover: none)').matches) return;
+    document.querySelectorAll('.card').forEach((card) => {
+      card.addEventListener('mousemove', (e) => {
+        const rect = card.getBoundingClientRect();
+        card.style.setProperty('--mx', `${e.clientX - rect.left}px`);
+        card.style.setProperty('--my', `${e.clientY - rect.top}px`);
+      });
+    });
+  }
+
+  document.addEventListener('DOMContentLoaded', () => {
+    initLangSwitch();
+    initNav();
+    initReveals();
+    initRouteDraw();
+    initCounters();
+    initNavShrink();
+    initCursorGlow();
+    initPanelTilt();
+    initCardSpotlight();
+  });
+})();
+
+</script>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
